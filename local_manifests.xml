@@ -17,7 +17,7 @@
   <project path="vendor/xiaomi/flame" name="proprietary_vendor_xiaomi_flame" remote="flame4blame"/>
 
   <!-- Vendor Trees Common -->
-  <project path="vendor/xiaomi/sm4450-common" name="proprietary_vendor_xiaomi_sm4450" remote="flame4blame"/>
+  <project path="vendor/xiaomi/sm4450-common" name="proprietary_vendor_xiaomi_sm4450-common" remote="flame4blame"/>
   
   <!-- Kernel -->
   <project path="device/xiaomi/flame-kernel" name="android_device_xiaomi_flame-kernel" remote="flame4blame"/>
